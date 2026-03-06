@@ -1,0 +1,6 @@
+{
+  "name": "gemini-skill",
+  "version": "1.0.0",
+  "description": "Give Claude Code a second opinion using Google's Gemini CLI",
+  "skills": ["skills/gemini"]
+}
