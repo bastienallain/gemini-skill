@@ -1,6 +1,6 @@
 ---
 name: gemini
-description: Use when Claude Code needs a second opinion, verification, or deeper research on technical matters. This includes researching how a library or API works, confirming implementation approaches, verifying technical assumptions, understanding complex code patterns, or getting alternative perspectives on architectural decisions. The agent leverages the Gemini CLI to provide independent analysis and validation.
+description: Use when Claude Code needs a second opinion, verification, or deeper research on technical matters. This includes researching how a library or API works, confirming implementation approaches, verifying technical assumptions, understanding complex code patterns, or getting alternative perspectives on architectural decisions. The agent leverages the Gemini CLI to provide independent analysis and validation. Also use for Large Context Delegation: delegate reading massive directories or log files to Gemini to save your own context window and tokens.
 ---
 
 # Gemini - Second Opinion Agent
@@ -16,6 +16,7 @@ Serve as Claude Code's technical consultant for:
 - Alternative perspectives on architectural decisions
 - Deep analysis of complex code patterns
 - Validation of best practices and patterns
+- **Large Context Delegation**: Delegate reading massive amounts of code or logs to cheap Gemini to save your expensive Claude Pro tokens.
 
 ## How to Operate
 

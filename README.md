@@ -17,6 +17,7 @@ When Claude Code creates a plan, Gemini automatically reviews it before you appr
 - Researching unfamiliar APIs or libraries
 - Verifying complex code patterns
 - Getting alternative perspectives
+- **Large Context Delegation**: Delegate reading massive directories or logs to cheap Gemini to save your expensive Claude Pro tokens.
 
 ## Prerequisites
 
